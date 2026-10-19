@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="#453D35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-category="画面">
+  <title>ライブアクティビティ</title>
+  <desc>Dynamic Island のカプセルに、車両の正面と残り時間の線。</desc>
+  <rect x="4" y="14" width="40" height="20" rx="10"/>
+  <rect x="11" y="18.4" width="9" height="11.2" rx="3" fill="#C23B22" fill-opacity=".14" stroke="#C23B22"/>
+  <path d="M11 24h9" stroke="#C23B22"/>
+  <path d="M26 21h8M26 27h5" stroke="#8A6200"/>
+</svg>
