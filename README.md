@@ -128,7 +128,7 @@ Custom colors retain their original values in color previews and exports, so che
 | Food | Groceries, matcha, onigiri, pudding, ramen, sake, takeout |
 | Travel | Bus, drive, gift, lodging, passport, pin, plane, sight, taxi, ticket, train, walk |
 | Everyday | Entertainment, medicine, other, rent, shopping, SIM, subscription, tissue, top-up, utilities |
-| Interface | Appearance, back, calendar, camera, chats, clear, clock, cloud, copy, database, delete account, developer, device, directions, done, download, edit, expand, failed, filter, fit, folder, forget, hide, info, invite, language, later, layers, link, list, locate, map, memory, model, more, nearby, note, photo, plus, privacy, profile, refresh, reschedule, scan, schedule, seal, search, send, settings, share, sheet, sign out, sparkle, stats, storage, swap, trash, undo, usage, want |
+| Interface | Appearance, back, calendar, camera, chats, clear, clock, cloud, copy, database, delete account, developer, device, directions, done, download, edit, expand, failed, filter, fit, folder, forget, hide, info, invite, language, later, layers, link, list, locate, map, memory, model, more, nearby, note, photo, plus, privacy, profile, rain, refresh, reschedule, scan, schedule, seal, search, send, settings, share, sheet, sign out, sparkle, stats, storage, swap, trash, undo, usage, want |
 | Knot | Knot |
 
 ## Project files and checks

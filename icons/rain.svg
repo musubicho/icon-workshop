@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="#453D35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-category="画面">
+  <title>雨</title>
+  <desc>雲の下に、斜めに落ちる三本の雨粒。</desc>
+  <path d="M14 31h21a8 8 0 0 0 1.5-15.9A11 11 0 0 0 15.2 13 9 9 0 0 0 14 31Z"/>
+  <path d="M17 36l-2.4 6M25 36l-2.4 6M33 36l-2.4 6" stroke="#C23B22"/>
+</svg>
